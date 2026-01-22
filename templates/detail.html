@@ -1,0 +1,28 @@
+{% extends 'base.html' %}
+{% block content %}
+<div class="container text-center w-75 p-5 mt-3 border border-2  border-danger">
+    <h3>Book details</h3>
+    <table class="table table-bordered border-danger">
+        <tr>
+            <th>Title</th>
+            <td>{{book.title}}</td>
+        </tr>
+        <tr>
+            <th>Author</th>
+            <td>{{book.author}}</td>
+        </tr>
+        <tr>
+            <th>Price</th>
+            <td>{{book.price}}</td>
+        </tr>
+        <tr>
+            <th>Language</th>
+            <td>{{book.language}}</td>
+        </tr>
+        <tr>
+            <th>Image</th>
+            <td><img src="{{book.image.url}}" width="200px;" height="200px;"></td>
+        </tr>
+    </table>
+</div>
+{% endblock %}
